@@ -7,26 +7,25 @@ Deux voies possibles. **GitHub Pages** est la plus directe puisque le dépôt ex
 
 ## Voie 1 — GitHub Pages (recommandé, dépôt déjà en place)
 
-Le dépôt local est prêt : commit initial créé, `origin` configuré, branche `main`.
-Il ne manque que l'authentification, que je ne peux pas faire à votre place.
+Le dépôt est **déjà publié**. Les deux commits initiaux sont sur `main`, et le remote utilise
+SSH — votre clé `id_ed25519` étant enregistrée sur GitHub, **aucun mot de passe ne sera jamais
+demandé**.
 
-### Étape 1 — Envoyer le code
-
-Ouvrez un terminal **à vous** (Git Bash, PowerShell, ou le terminal de votre éditeur) dans
-le dossier du projet, puis :
+### Étape 1 — Envoyer les prochaines modifications
 
 ```bash
-git push -u origin main
+git add -A
+git commit -m "Description du changement"
+git push
 ```
 
-Git Credential Manager va ouvrir une fenêtre de connexion GitHub dans votre navigateur.
-Autorisez, et l'envoi se fait.
+C'est tout. GitHub Pages republie automatiquement, en une minute environ.
 
-> **Si la fenêtre ne s'ouvre pas**, créez un *Personal Access Token* sur
-> https://github.com/settings/tokens (droits `repo`), puis utilisez-le comme mot de passe
-> quand Git vous demande vos identifiants.
+> **Si un jour la clé SSH change** et que le push échoue, la solution de repli est HTTPS :
+> `git remote set-url origin https://github.com/djelloulB/miel-nigelle.git`, puis Git
+> Credential Manager ouvrira une fenêtre de connexion dans le navigateur.
 
-### Étape 2 — Activer Pages
+### Étape 2 — Activer Pages (à faire une fois)
 
 1. Sur GitHub, ouvrez le dépôt → onglet **Settings**
 2. Dans le menu de gauche : **Pages**
@@ -42,16 +41,6 @@ https://djelloulb.github.io/miel-nigelle/
 
 **Vérifié** : le projet n'utilise aucun chemin absolu. La page fonctionnera donc telle quelle
 dans un sous-dossier, sans modification.
-
-### Étape 3 — Mettre à jour plus tard
-
-```bash
-git add -A
-git commit -m "Description du changement"
-git push
-```
-
-GitHub Pages republie automatiquement, en une minute environ.
 
 > **À savoir** : Pages sert tout le dépôt. Les fichiers `DESIGN.md`, `PRODUCT.md` et
 > `METTRE-EN-LIGNE.md` seront donc accessibles publiquement par leur URL. Ce n'est pas
