@@ -1,0 +1,13 @@
+# Normalise les fins de ligne : les fichiers texte restent en LF dans le dépôt,
+# quelle que soit la machine qui les modifie. Évite les diff parasites.
+* text=auto eol=lf
+
+# Binaires — jamais de conversion
+*.woff2  binary
+*.woff   binary
+*.ttf    binary
+*.jpg    binary
+*.jpeg   binary
+*.png    binary
+*.webp   binary
+*.ico    binary

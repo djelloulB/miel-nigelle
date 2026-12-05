@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T14:28:00+01:00",
+  "title": "Design System: Miels et Nigelle — La Ruche Ouverte",
+  "extensions": {
+    "colorMeta": {
+      "honey-veil": {
+        "role": "primary",
+        "displayName": "Voile miel",
+        "canonical": "rgba(239, 197, 95, .22)",
+        "tonalRamp": ["oklch(28% 0.070 74)", "oklch(38% 0.095 75)", "oklch(49% 0.120 74)", "oklch(60% 0.140 74)", "oklch(72.8% 0.140 76)", "oklch(84% 0.115 80)", "oklch(94% 0.055 85)", "oklch(97% 0.028 88)"]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Papier cire",
+        "canonical": "oklch(96.2% 0.016 86)",
+        "tonalRamp": ["oklch(18% 0.012 80)", "oklch(30% 0.016 80)", "oklch(42% 0.020 82)", "oklch(54% 0.024 83)", "oklch(66% 0.026 84)", "oklch(78% 0.024 85)", "oklch(90.7% 0.022 81)", "oklch(96.2% 0.016 86)"]
+      },
+      "paper-2": {
+        "role": "neutral",
+        "displayName": "Papier surélevé",
+        "canonical": "oklch(98.8% 0.009 94)",
+        "tonalRamp": ["oklch(18% 0.012 80)", "oklch(30% 0.016 80)", "oklch(42% 0.020 82)", "oklch(54% 0.024 83)", "oklch(66% 0.026 84)", "oklch(80% 0.022 86)", "oklch(90.7% 0.022 81)", "oklch(98.8% 0.009 94)"]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Encre brun ruche",
+        "canonical": "oklch(22.4% 0.022 73)",
+        "tonalRamp": ["oklch(15% 0.010 70)", "oklch(22.4% 0.022 73)", "oklch(32% 0.028 75)", "oklch(44% 0.032 76)", "oklch(56% 0.031 78)", "oklch(70% 0.028 80)", "oklch(84% 0.022 82)", "oklch(94% 0.014 84)"]
+      },
+      "ink-2": {
+        "role": "primary",
+        "displayName": "Encre +1",
+        "canonical": "oklch(26.7% 0.031 79)",
+        "tonalRamp": ["oklch(15% 0.010 70)", "oklch(22.4% 0.022 73)", "oklch(26.7% 0.031 79)", "oklch(38% 0.034 78)", "oklch(52% 0.032 79)", "oklch(68% 0.028 80)", "oklch(84% 0.022 82)", "oklch(94% 0.014 84)"]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Encre adoucie",
+        "canonical": "oklch(36.8% 0.035 77)",
+        "tonalRamp": ["oklch(15% 0.010 70)", "oklch(24% 0.026 74)", "oklch(36.8% 0.035 77)", "oklch(48% 0.036 78)", "oklch(60% 0.033 79)", "oklch(72% 0.028 80)", "oklch(85% 0.021 82)", "oklch(94% 0.014 84)"]
+      },
+      "chalk": {
+        "role": "tertiary",
+        "displayName": "Craie de marge",
+        "canonical": "oklch(49.2% 0.047 83)",
+        "tonalRamp": ["oklch(16% 0.020 75)", "oklch(27% 0.028 78)", "oklch(38% 0.038 80)", "oklch(49.2% 0.047 83)", "oklch(61% 0.045 84)", "oklch(74% 0.038 85)", "oklch(86% 0.028 85)", "oklch(94.2% 0.020 85)"]
+      },
+      "chalk-dark": {
+        "role": "tertiary",
+        "displayName": "Craie sur bois",
+        "canonical": "oklch(94.2% 0.020 85)",
+        "tonalRamp": ["oklch(16% 0.020 75)", "oklch(27% 0.028 78)", "oklch(38% 0.038 80)", "oklch(49.2% 0.047 83)", "oklch(61% 0.045 84)", "oklch(74% 0.038 85)", "oklch(86% 0.028 85)", "oklch(94.2% 0.020 85)"]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Filet",
+        "canonical": "oklch(90.7% 0.022 81)",
+        "tonalRamp": ["oklch(18% 0.012 80)", "oklch(30% 0.016 80)", "oklch(42% 0.020 82)", "oklch(54% 0.024 83)", "oklch(66% 0.026 84)", "oklch(78% 0.024 85)", "oklch(90.7% 0.022 81)", "oklch(96.2% 0.016 86)"]
+      },
+      "wood": {
+        "role": "secondary",
+        "displayName": "Bois de toiture",
+        "canonical": "oklch(52.2% 0.081 64)",
+        "tonalRamp": ["oklch(16% 0.030 60)", "oklch(26% 0.048 61)", "oklch(36% 0.062 62)", "oklch(43.9% 0.061 61)", "oklch(52.2% 0.081 64)", "oklch(61.9% 0.081 69)", "oklch(76% 0.065 72)", "oklch(90% 0.035 78)"]
+      },
+      "wood-2": {
+        "role": "secondary",
+        "displayName": "Bois clair",
+        "canonical": "oklch(61.9% 0.081 69)",
+        "tonalRamp": ["oklch(16% 0.030 60)", "oklch(26% 0.048 61)", "oklch(36% 0.062 62)", "oklch(43.9% 0.061 61)", "oklch(52.2% 0.081 64)", "oklch(61.9% 0.081 69)", "oklch(76% 0.065 72)", "oklch(90% 0.035 78)"]
+      },
+      "wood-line": {
+        "role": "secondary",
+        "displayName": "Bois foncé",
+        "canonical": "oklch(43.9% 0.061 61)",
+        "tonalRamp": ["oklch(16% 0.030 60)", "oklch(26% 0.048 61)", "oklch(36% 0.062 62)", "oklch(43.9% 0.061 61)", "oklch(52.2% 0.081 64)", "oklch(61.9% 0.081 69)", "oklch(76% 0.065 72)", "oklch(90% 0.035 78)"]
+      },
+      "honey": {
+        "role": "primary",
+        "displayName": "Miel opercule",
+        "canonical": "oklch(72.8% 0.140 76)",
+        "tonalRamp": ["oklch(18% 0.045 74)", "oklch(28% 0.070 74)", "oklch(38% 0.095 75)", "oklch(49% 0.120 74)", "oklch(60% 0.140 74)", "oklch(72.8% 0.140 76)", "oklch(84% 0.115 80)", "oklch(94% 0.055 85)"]
+      },
+      "honey-deep": {
+        "role": "primary",
+        "displayName": "Miel pressé",
+        "canonical": "oklch(53.1% 0.114 65)",
+        "tonalRamp": ["oklch(18% 0.045 74)", "oklch(28% 0.070 74)", "oklch(38% 0.095 75)", "oklch(53.1% 0.114 65)", "oklch(66% 0.135 70)", "oklch(78% 0.130 76)", "oklch(88% 0.100 80)", "oklch(95% 0.050 85)"]
+      },
+      "honey-glow": {
+        "role": "primary",
+        "displayName": "Miel éclairé",
+        "canonical": "oklch(79.7% 0.141 84)",
+        "tonalRamp": ["oklch(20% 0.050 74)", "oklch(32% 0.080 74)", "oklch(44% 0.105 74)", "oklch(56% 0.128 74)", "oklch(68% 0.142 76)", "oklch(79.7% 0.141 84)", "oklch(88% 0.110 86)", "oklch(95% 0.058 90)"]
+      },
+      "wax": {
+        "role": "neutral",
+        "displayName": "Opercule de cire",
+        "canonical": "oklch(91.0% 0.076 96)",
+        "tonalRamp": ["oklch(20% 0.030 85)", "oklch(32% 0.045 88)", "oklch(45% 0.060 90)", "oklch(58% 0.072 92)", "oklch(70% 0.080 94)", "oklch(81% 0.080 95)", "oklch(91.0% 0.076 96)", "oklch(96.5% 0.045 96)"]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Réhaut",
+        "canonical": "oklch(99.4% 0.009 94)",
+        "tonalRamp": ["oklch(18% 0.012 80)", "oklch(30% 0.016 80)", "oklch(42% 0.020 82)", "oklch(54% 0.024 83)", "oklch(68% 0.026 84)", "oklch(82% 0.024 86)", "oklch(92% 0.018 90)", "oklch(99.4% 0.009 94)"]
+      },
+      "veil-strong": {
+        "role": "neutral",
+        "displayName": "Voile fort — côté texte",
+        "canonical": "rgba(20, 14, 6, .68)",
+        "tonalRamp": ["oklch(14.6% 0.016 66)", "oklch(20.4% 0.022 66)", "oklch(30% 0.026 66)", "oklch(42% 0.028 66)", "oklch(56% 0.026 66)", "oklch(70% 0.022 66)", "oklch(84% 0.016 66)", "oklch(95% 0.008 66)"]
+      },
+      "veil-soft": {
+        "role": "neutral",
+        "displayName": "Voile doux — côté ruche",
+        "canonical": "rgba(20, 14, 6, .44)",
+        "tonalRamp": ["oklch(14.6% 0.016 66)", "oklch(20.4% 0.022 66)", "oklch(30% 0.026 66)", "oklch(42% 0.028 66)", "oklch(56% 0.026 66)", "oklch(70% 0.022 66)", "oklch(84% 0.016 66)", "oklch(95% 0.008 66)"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "① Affichage — h1", "fontSize": "clamp(38px, 4.2vw, 64px)", "purpose": "h1 du premier écran uniquement — « Chaque besoin a son cadre. »" },
+      "display-sm": { "displayName": "① Affichage — h1 ≤760 px", "fontSize": "clamp(36px, 10vw, 50px)", "purpose": "Le h1 sous 760 px : il ne rétrécit pas, il se resserre — la borne basse descend à 36 px parce que la colonne de texte du hero s'est resserrée." },
+      "display-slate": { "displayName": "① Affichage — ardoise", "fontSize": "clamp(19px, 2vw, 25px)", "purpose": "La phrase manuscrite de la bande ardoise, pleine largeur, en Kalam." },
+      "headline": { "displayName": "② Titres de section — h2", "fontSize": "clamp(34px, 3.6vw, 54px)", "purpose": "Les h2 de section : « Soulevez un cadre. », « Le garde-manger. », « Ce qu'on demande à la ruche. »" },
+      "headline-diagnostic": { "displayName": "② Titres de section — diagnostic", "fontSize": "clamp(36px, 4.4vw, 58px)", "purpose": "« Répondez, la ruche imprime. » en Kalam --honey-glow, sur bande sombre uniquement." },
+      "headline-bulletin": { "displayName": "② Titres de section — bulletin", "fontSize": "clamp(34px, 4vw, 50px)", "purpose": "Le titre manuscrit du bulletin, même voix que le diagnostic, autre bande." },
+      "title": { "displayName": "③ Titres de carte — 21 px", "fontSize": "21px", "purpose": "Nom de cadre (en-tête bois), nom de produit du garde-manger, question de FAQ, prix du résultat de diagnostic." },
+      "title-result": { "displayName": "③ Titres de carte — 22 px", "fontSize": "22px", "purpose": "Nom du produit trouvé par le diagnostic ; glyphe + de la pastille de FAQ." },
+      "title-lg": { "displayName": "③ Titres de carte — 23 px", "fontSize": "23px", "purpose": "Titre d'étape de la fabrique, wordmark de la toiture, annotation craie du SVG." },
+      "title-glyph": { "displayName": "③ Titres de carte — 24 px", "fontSize": "24px", "purpose": "Le + de la pastille compacte : un glyphe, pas une lettre." },
+      "title-xl": { "displayName": "③ Titres de carte — 25 px", "fontSize": "25px", "purpose": "Chapeau du tiroir panier, wordmark du socle, note « le cadre est vide »." },
+      "title-numeral": { "displayName": "③ Titres de carte — 26 px", "fontSize": "26px", "purpose": "Numéro pochoir de la ruche SVG, sous-total du panier, confirmation du bulletin." },
+      "body": { "displayName": "④ Corps — 18 px", "fontSize": "18px", "purpose": "Texte courant, plafonné à 68 ch ; les chapeaux de section resserrent à 56 ch." },
+      "body-diagnostic": { "displayName": "④ Corps — journal du diagnostic", "fontSize": "18.5px", "purpose": "Le journal tapé ligne à ligne, à line-height 1.7." },
+      "body-sm": { "displayName": "④ Corps — 17 px", "fontSize": "17px", "purpose": "Corps sous 760 px, champ email, champ de quantité, prix des listes, libellé SVG des cadres." },
+      "body-xs": { "displayName": "④ Corps — 16 px", "fontSize": "16px", "purpose": "Libellé du bouton panier, « Dans le cadre … », « Recommencer le diagnostic », ligne d'accroche du socle." },
+      "body-2xs": { "displayName": "④ Corps — 15,5 px", "fontSize": "15.5px", "purpose": "Puce produit du hero, lien « Tout le cadre … », format de conditionnement, nom de produit sous 520 px." },
+      "lede": { "displayName": "⑤ Texte secondaire — chapeau", "fontSize": "clamp(19px, 1.5vw, 22px)", "purpose": "Paragraphe d'ouverture du hero — mesure plafonnée à 36 ch par décision, en --chalk-dark (et non --ink-soft) depuis que le hero porte une photo." },
+      "secondary": { "displayName": "⑤ Texte secondaire — 17,5 px", "fontSize": "17.5px", "purpose": "Les réponses de la FAQ, en retrait de 56 px." },
+      "label": { "displayName": "⑥ Libellés — 15 px / .12em", "fontSize": "15px", "purpose": "Intitulés de colonnes du socle, en petites capitales espacées." },
+      "label-nav": { "displayName": "⑥ Libellés — 16,5 px / .04em", "fontSize": "16.5px", "purpose": "Liens de navigation de la toiture et du socle. Seul pas franchement partagé : il sert aussi de corps aux preuves du hero et au texte des étapes." },
+      "label-announce": { "displayName": "⑥ Libellés — 14 px / .04em", "fontSize": "14px", "purpose": "Bandeau d'annonce, mention légale du socle, compteur du panier, libellé du résultat de diagnostic." },
+      "micro": { "displayName": "⑦ Micro-texte — 13,5 px", "fontSize": "13.5px", "purpose": "Mention sous le nom de produit (« 250 g · lot n° 12 »), étiquettes de paiement, ligne du tiroir panier." },
+      "micro-xs": { "displayName": "⑦ Micro-texte — 13 px", "fontSize": "13px", "purpose": "L'action « retirer » du tiroir — le plus petit texte du monde." },
+      "hand": { "displayName": "— Voix manuscrite — 19 px", "fontSize": "19px", "purpose": "Notes de marge, états vides, confirmations, libellé « Dans le cadre … ». Toujours posée de biais." },
+      "hand-lg": { "displayName": "— Voix manuscrite — 20 px", "fontSize": "20px", "purpose": "Note de stock du garde-manger (-0.8deg) ; wordmark de la toiture sous 760 px." }
+    },
+    "typeRampNotes": [
+      "L'échelle réellement présente dans styles.css compte 27 pas distincts (19 valeurs en px, 7 clamp() dont les bornes sont comptées à part, 2 valeurs relatives en em). Le CSS n'a pas été modifié pour la réduire : c'est la documentation qui a été portée à 27 pas.",
+      "Trois paires sont des quasi-doublons assumés, reconnus comme arrondis d'auteur et non comme pas intentionnels : 16 / 16,5, 17 / 17,5 et 13 / 13,5. Ce sont les seules qu'il faudrait fusionner si l'échelle devait être resserrée — et il ne faut pas en ajouter une quatrième.",
+      "Les valeurs relatives (.6em pour <sup>, .8em pour le « et » du wordmark) ne sont pas des pas d'échelle : elles sont proportionnelles à leur contexte.",
+      "Un même pas peut servir deux rôles voisins — 16,5 px est à la fois un libellé de navigation et un corps secondaire — mais un pas n'est documenté qu'une fois, jamais dupliqué en seconde source de vérité."
+    ],
+    "shadows": [
+      { "name": "shadow-soft", "value": "0 18px 40px rgba(0, 0, 0, .18)", "purpose": "Massif du bulletin, posé sur le sol papier." },
+      { "name": "shadow-lift", "value": "0 28px 56px rgba(0, 0, 0, .24)", "purpose": "Carte de cadre au survol / focus, et toast." },
+      { "name": "shadow-hive", "value": "drop-shadow(0 16px 28px rgba(60, 45, 20, .18))", "purpose": "Corps de la ruche SVG — seule ombre teintée bois du monde, employée quand la ruche est posée sur le sol papier. Sur photo, c'est --shadow-object qui prend le relais." },
+      { "name": "shadow-panel", "value": "0 24px 56px rgba(0, 0, 0, .45)", "purpose": "Panneau du diagnostic, détaché de la bande encre." },
+      { "name": "shadow-drawer", "value": "-24px 0 56px rgba(34, 26, 16, .28)", "purpose": "Tiroir panier, projeté vers la gauche." },
+      { "name": "shadow-btn", "value": "0 10px 24px rgba(0, 0, 0, .18)", "purpose": "Bouton plein au repos." },
+      { "name": "shadow-btn-hover", "value": "0 16px 32px rgba(0, 0, 0, .24)", "purpose": "Bouton plein au survol." },
+      { "name": "shadow-add", "value": "0 6px 14px rgba(0, 0, 0, .18)", "purpose": "Pastille compacte d'ajout au panier." },
+      { "name": "shadow-roof", "value": "linear-gradient(180deg, rgba(46, 33, 19, .28), transparent)", "purpose": "Décolle la toiture collante du contenu qui défile dessous (6 px)." },
+      { "name": "shadow-title", "value": "0 2px 24px rgba(0, 0, 0, .45)", "purpose": "Jeton --shadow-title : le h1 du hero, posé sur la photographie. Extrait d'une valeur écrite en dur — c'est cette extraction qui a ramené le détecteur de 3 constats design-system-color à 0. Usage strictement limité à un texte posé sur une image." },
+      { "name": "shadow-ink", "value": "0 1px 14px rgba(0, 0, 0, .50)", "purpose": "Jeton --shadow-ink : le chapeau .lede du hero, posé sur la photographie. Comme les trois autres ombres de lisibilité, il ne dispense pas du voile — il rattrape un contraste marginal, il ne remplace pas la garantie ≥ 4,5:1." },
+      { "name": "shadow-action", "value": "0 12px 30px rgba(0, 0, 0, .42)", "purpose": "Jeton --shadow-action : l'ombre de repos du bouton plein dans le hero. Seule substitution d'ombre de bouton du monde, justifiée par le fond photographique ; ailleurs, le bouton garde --shadow-btn." },
+      { "name": "shadow-object", "value": "0 22px 44px rgba(0, 0, 0, .50)", "purpose": "Jeton --shadow-object : l'ombre portée de la ruche quand elle est posée sur la photographie. Le noir est franc là où l'ombre du sol papier est teintée bois, parce qu'une ombre teintée se confond avec l'image et que le dessin doit paraître posé dessus, pas collé dedans." },
+      { "name": "shade-void", "value": "rgba(0, 0, 0, .38)", "purpose": "Jeton --shade-void : l'ellipse de sol de la ruche sur photo, en remplacement du brun teinté rgba(60, 45, 20, .16). Un contact sur image doit être franc pour être vu." },
+      { "name": "rule-on-media", "value": "rgba(242, 235, 221, .26)", "purpose": "Jeton --rule-on-media : un --chalk-dark à 26 %, seul filet autorisé sur une photographie — il sépare la liste d'engagements du hero. Ni --line ni --wood-line ne survivent à une image claire comme à une image sombre." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(.16, 1, .3, 1)", "purpose": "Courbe unique de tout le monde — soulèvements, révélations, entrées de tiroir." },
+      { "name": "drip", "value": "drip 4.8s ease-in-out infinite", "purpose": "Filet de miel du cadre soulevé : croissance du trait (stroke-dashoffset 32 → 0 sur 26 % de la boucle), puis maintien." },
+      { "name": "drop-end", "value": "drop-end 4.8s ease-in-out infinite", "purpose": "Goutte du filet : chute à 34 %, maintien, sortie à 78 %, retour discret." },
+      { "name": "frame-lift", "value": "transform .5s cubic-bezier(.16, 1, .3, 1)", "purpose": "Élévation de -46 px du cadre de ruche et de ses pièces (bois, opercule, numéro, filet)." },
+      { "name": "reveal", "value": "opacity .8s cubic-bezier(.16, 1, .3, 1), transform .8s cubic-bezier(.16, 1, .3, 1)", "purpose": "Révélation unique au défilement (translateY 16px → 0), déclenchée une seule fois par élément." },
+      { "name": "chip-in", "value": "chip-in .45s cubic-bezier(.16, 1, .3, 1)", "purpose": "Entrée des puces produits du cadre soulevé, décalées de 70 ms." },
+      { "name": "cart-in", "value": "cart-in .45s cubic-bezier(.16, 1, .3, 1)", "purpose": "Glissement du tiroir panier depuis la droite." },
+      { "name": "fade-in", "value": "fade-in .3s ease", "purpose": "Voile du tiroir panier." },
+      { "name": "toast-in", "value": "toast-in .4s cubic-bezier(.16, 1, .3, 1)", "purpose": "Apparition du toast manuscrit." },
+      { "name": "blink", "value": "blink 1s steps(1) infinite", "purpose": "Curseur ▌ du diagnostic, pendant la frappe d'une ligne." },
+      { "name": "ship-fill", "value": "width .6s cubic-bezier(.16, 1, .3, 1)", "purpose": "Jauge de livraison offerte du tiroir panier." }
+    ],
+    "breakpoints": [
+      { "name": "lg", "value": "1120px", "purpose": "Fabrique 4-up → 2-up (row-gap 56 px). N'affecte plus les cadres, désormais 2-up par défaut." },
+      { "name": "md", "value": "980px", "purpose": "La grille du hero passe en colonne unique — elle est portée par .hero-inner depuis la refonte du hero en pleine largeur, plus par .hero ; la ruche et les puces se plafonnent à 520 px." },
+      { "name": "frames", "value": "820px", "purpose": "Cadres 2-up → 1 colonne ; nth-child(even) retombe à margin-top: 0 et l'alternance des en-têtes disparaît. Seuil relevé depuis 760 px : une carte a besoin de cette largeur pour loger vignette + nom + prix + pastille sans couper les noms." },
+      { "name": "sm", "value": "760px", "purpose": "Corps 18 → 17 px ; toiture sur deux rangées et navigation défilante ; fabrique en colonne unique ; annotations craie du SVG masquées ; socle 2 colonnes ; hero : bascule sur hero-mobile.jpg avec cadrage center 45%, min-height annulé, h1 à clamp(36px, 10vw, 50px) et padding du .hero-inner resserré à 36px / 44px." },
+      { "name": "thumbs", "value": "520px", "purpose": "Vignettes produit réduites (64 → 54 px, 52 → 46 px), gouttières des cadres et de la liste resserrées, .stock-fmt masqué." },
+      { "name": "xs", "value": "460px", "purpose": "Socle en colonne unique ; boutons pleine largeur dans le hero." }
+    ],
+    "radii": [
+      { "name": "xs", "value": "4px", "purpose": "Anneau de focus global et opercule de cire SVG. Le plus petit coin du monde." },
+      { "name": "sm", "value": "6px", "purpose": "Étiquettes de paiement du socle, plinthe de la ruche SVG." },
+      { "name": "skip", "value": "8px", "purpose": "Rayon d'objet, hors progression : la pastille du lien d'évitement (.skip). Un 10 px y paraîtrait mou à côté des 4 px du contour de focus qui l'entoure." },
+      { "name": "thumb", "value": "9px", "purpose": "Rayon d'objet, hors progression : la vignette produit compacte (.pthumb--sm, 52 px). Un cran sous les 10 px de la vignette pleine pour que la réduction se lise aussi dans le coin." },
+      { "name": "md", "value": "10px", "purpose": "Boutons, champs, vignette produit pleine (64 px), séparateur de diagnostic et de bulletin." },
+      { "name": "lg", "value": "12px", "purpose": "--radius : cadres, puces, panneau et résultat de diagnostic, toast." },
+      { "name": "xl", "value": "18px", "purpose": "calc(var(--radius) + 6px) : le massif encre du bulletin, dont la taille réclame un coin plus généreux." },
+      { "name": "pill", "value": "999px", "purpose": "Toute pièce courte et tactile : bouton panier, compteur, puce, pastille d'ajout, pastille de choix, pastille d'étape, +/× de la FAQ, jauge de livraison. Jamais sur un bloc de texte." }
+    ],
+    "shapes": [
+      { "name": "--drop", "value": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 30'%3E%3Cpath d='M12 1.5C12 1.5 4 11 4 18a8 8 0 0 0 16 0C20 11 12 1.5 12 1.5Z' fill='%23000'/%3E%3C/svg%3E\")", "purpose": "La goutte de miel, déclarée dans :root. Employée exclusivement comme masque CSS (mask: var(--drop) center / 23px 29px no-repeat, 19px 24px en compact), jamais comme background-image : le noir du data-URI est indifférent, seul son alpha compte, et la goutte prend la couleur du fond qui la porte. C'est la marque de repli de la maison pour une vignette sans photo — pas un ornement." }
+    ]
+  },
+  "components": [
+    {
+      "name": "Bande photographique du hero",
+      "kind": "custom",
+      "refersTo": "hero",
+      "description": "Le premier écran : une bande pleine largeur sous un voile sombre, deux porteurs distincts — .hero porte le fond, la photo, le voile, le min-height et le padding horizontal ; .hero-inner porte la grille 5fr/6fr, le max-width de 1360 px et le padding vertical. Le voile superpose un dégradé horizontal 100deg (--veil-strong rgba(20,14,6,.68) côté texte → --veil-soft rgba(20,14,6,.44) côté ruche) et un dégradé vertical 180deg (rgba(20,14,6,.12) → rgba(20,14,6,.34)) : le contraste a été mesuré sur le rendu réel, texte masqué, de 6,53:1 (titre) à 9,77:1 (puces produit), et la règle tenue est ≥ 4,5:1 même sur une photo entièrement blanche. Deux images pour un seul fond, bascule à 760 px (hero.jpg 1920×1080 center 52% ; hero-mobile.jpg 900×1200 center 45%). Tout ce qui est posé sur la photo est inversé par un jeu de règles .hero--media … : titre et puces en --paper, mot accentué en --honey-glow, chapeau et engagements en --chalk-dark, icônes en --honey-glow, filet d'engagements en --rule-on-media, étiquettes de la ruche en --paper, annotation craie en --chalk-dark, ombre au sol en --shade-void, ombre portée en --shadow-object. Les puces produit, elles, ne sont PAS inversées : leur fond --white les pose sur l'image comme des étiquettes.",
+      "html": "<section class=\"ds-hero\"><div class=\"ds-hero-inner\"><div class=\"ds-hero-copy\"><h1>Chaque besoin<br>a son <strong>cadre</strong>.</h1><p class=\"ds-lede\">Miels bruts, nigelle d'Éthiopie et préparations infusées quarante jours : rangés comme dans une ruche.</p><div class=\"ds-hero-cta\"><a class=\"ds-btn\" href=\"#\">Trouver mon cadre</a><a class=\"ds-ghost\" href=\"#\">Voir les miels bruts</a></div><ul class=\"ds-proof\"><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3 C12 3 6 10 6 15 a6 6 0 0 0 12 0 C18 10 12 3 12 3 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/></svg>Miel brut, jamais chauffé</li><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 21 C7 17 4 12 5 7 c5 -1 9 1 11 4 M12 21 c5 -4 8 -9 7 -14 -5 -1 -9 1 -11 4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg>Nigelle 1<sup>re</sup> pression à froid</li></ul></div><div class=\"ds-hero-hive\"><span class=\"ds-chip\">Immunité</span><span class=\"ds-chip\">Respiration</span><span class=\"ds-chip\">Digestion</span><p class=\"ds-chips-title\">Dans le cadre <b>Respiration</b> :</p><span class=\"ds-chip ds-chip--row\">Miel Thym <b>18,90 €</b></span></div></div></section>",
+      "css": ".ds-hero { position: relative; overflow: hidden; background-color: var(--ink, #221A10); background-image: url('assets/photos/hero.jpg'); background-size: cover; background-position: center 52%; background-repeat: no-repeat; min-height: clamp(520px, 70vh, 720px); display: flex; align-items: center; padding: 0 clamp(20px, 4vw, 56px); } .ds-hero::before { content: \"\"; position: absolute; inset: 0; z-index: 0; background: linear-gradient(100deg, var(--veil-strong, rgba(20,14,6,.68)) 0%, rgba(20,14,6,.58) 38%, rgba(20,14,6,.48) 70%, var(--veil-soft, rgba(20,14,6,.44)) 100%), linear-gradient(180deg, rgba(20,14,6,.12), rgba(20,14,6,.34)); } .ds-hero-inner { position: relative; z-index: 1; width: 100%; max-width: 1360px; margin: 0 auto; padding: clamp(40px, 6vh, 76px) 0 clamp(48px, 7vh, 92px); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(32px, 4vw, 64px); align-items: center; } .ds-hero-copy h1 { margin: 0; font-family: var(--font-display, 'Zilla Slab', Georgia, serif); font-size: clamp(38px, 4.2vw, 64px); font-weight: 700; line-height: 1.08; letter-spacing: -0.015em; color: var(--paper, #F7F2E7); text-shadow: var(--shadow-title, 0 2px 24px rgba(0,0,0,.45)); } .ds-hero-copy h1 strong { color: var(--honey-glow, #E8B440); } .ds-lede { margin: 26px 0 0; max-width: 36ch; font-family: var(--font-body, 'Cabin', sans-serif); font-size: clamp(19px, 1.5vw, 22px); line-height: 1.6; color: var(--chalk-dark, #F2EBDD); text-shadow: var(--shadow-ink, 0 1px 14px rgba(0,0,0,.5)); } .ds-hero-cta { display: flex; align-items: center; gap: 28px; margin-top: 40px; flex-wrap: wrap; } .ds-btn { display: inline-block; background: var(--honey, #D9992B); color: var(--ink, #221A10); font-family: var(--font-body, 'Cabin', sans-serif); font-weight: 700; font-size: 18px; line-height: 1.6; text-decoration: none; border: none; border-radius: 10px; padding: 15px 28px; cursor: pointer; box-shadow: var(--shadow-action, 0 12px 30px rgba(0,0,0,.42)); transition: background .35s cubic-bezier(.16,1,.3,1), transform .35s cubic-bezier(.16,1,.3,1); } .ds-btn:hover { background: var(--honey-glow, #E8B440); transform: translateY(-2px); } .ds-ghost { display: inline-block; color: var(--paper, #F7F2E7); font-family: var(--font-body, 'Cabin', sans-serif); font-weight: 700; font-size: 18px; line-height: 1.6; text-decoration: underline; text-decoration-color: var(--honey-glow, #E8B440); text-underline-offset: 6px; text-decoration-thickness: 1.5px; transition: color .3s; } .ds-ghost:hover { color: var(--honey-glow, #E8B440); } .ds-proof { list-style: none; margin: 48px 0 0; padding: 26px 0 0; border-top: 1px solid var(--rule-on-media, rgba(242,235,221,.26)); display: flex; flex-direction: column; gap: 14px; } .ds-proof li { display: flex; align-items: center; gap: 13px; font-size: 16.5px; font-weight: 500; color: var(--chalk-dark, #F2EBDD); } .ds-proof svg { width: 24px; height: 24px; color: var(--honey-glow, #E8B440); flex: none; } .ds-hero-copy :focus-visible, .ds-hero-cta :focus-visible { outline: 2px dashed var(--chalk-dark, #F2EBDD); outline-offset: 3px; border-radius: 4px; } .ds-hero-hive { display: flex; flex-wrap: wrap; gap: 10px 12px; align-items: center; } .ds-chip { display: inline-flex; align-items: baseline; gap: 8px; background: var(--white, #FFFDF6); border: 1.5px solid var(--line, #E8DFD0); border-radius: 999px; padding: 8px 16px; font-family: var(--font-body, 'Cabin', sans-serif); font-size: 15.5px; font-weight: 500; color: var(--ink, #221A10); } .ds-chip b { font-variant-numeric: tabular-nums; color: var(--honey-deep, #985C0E); font-weight: 700; } .ds-chip--row { animation: none; } .ds-chips-title { flex-basis: 100%; margin: 0; font-size: 16px; color: var(--chalk-dark, #F2EBDD); font-variant: small-caps; letter-spacing: .05em; } .ds-chips-title b { color: var(--paper, #F7F2E7); }"
+    },
+    {
+      "name": "Bouton principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "L'action de conversion — aplat miel, encre dessus, 59 px de haut. S'applique aux <a> comme aux <button>.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Trouver mon cadre</a>",
+      "css": ".ds-btn-primary { display: inline-block; background: var(--honey, #D9992B); color: var(--ink, #221A10); font-family: var(--font-body, 'Cabin', sans-serif); font-weight: 700; font-size: 18px; line-height: 1.6; text-decoration: none; border: none; border-radius: 10px; padding: 15px 28px; cursor: pointer; box-shadow: 0 10px 24px rgba(0,0,0,.18); transition: transform .35s cubic-bezier(.16,1,.3,1), box-shadow .35s cubic-bezier(.16,1,.3,1), background .35s cubic-bezier(.16,1,.3,1); } .ds-btn-primary:hover { background: var(--honey-glow, #E8B440); transform: translateY(-2px); box-shadow: 0 16px 32px rgba(0,0,0,.24); } .ds-btn-primary:active { transform: translateY(0); } .ds-btn-primary:focus-visible { outline: 2px dashed var(--wood-line, #6B4A2E); outline-offset: 3px; }"
+    },
+    {
+      "name": "Lien fantôme",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Action secondaire : pas d'aplat, un soulignement de bois qui passe au miel pressé au survol.",
+      "html": "<a class=\"ds-btn-ghost\" href=\"#\">Voir les miels bruts</a>",
+      "css": ".ds-btn-ghost { display: inline-block; color: var(--ink-soft, #4A3D2A); font-family: var(--font-body, 'Cabin', sans-serif); font-weight: 700; font-size: 18px; line-height: 1.6; text-decoration: underline; text-decoration-color: var(--wood-line, #6B4A2E); text-underline-offset: 6px; text-decoration-thickness: 1.5px; transition: color .3s, text-decoration-color .3s; } .ds-btn-ghost:hover { color: var(--ink, #221A10); text-decoration-color: var(--honey-deep, #985C0E); } .ds-btn-ghost:focus-visible { outline: 2px dashed var(--wood-line, #6B4A2E); outline-offset: 3px; }"
+    },
+    {
+      "name": "Pastille compacte d'ajout",
+      "kind": "button",
+      "refersTo": "add-pill",
+      "description": "Le « + » des listes produits : 38 × 38, cercle miel. ÉTAT dans .add, GABARIT dans .add:not(.btn) — la géométrie ne vit que là.",
+      "html": "<button class=\"ds-add\" aria-label=\"Ajouter Miel Immunité au panier\">+</button>",
+      "css": ".ds-add { flex: none; display: inline-flex; align-items: center; justify-content: center; background: var(--honey, #D9992B); color: var(--ink, #221A10); border: none; font-weight: 700; font-family: var(--font-body, 'Cabin', sans-serif); cursor: pointer; box-shadow: 0 6px 14px rgba(0,0,0,.18); transition: transform .3s cubic-bezier(.16,1,.3,1), background .3s; width: 38px; height: 38px; border-radius: 999px; font-size: 24px; line-height: 1; padding: 0; } .ds-add:hover { background: var(--honey-glow, #E8B440); transform: translateY(-2px) scale(1.06); } .ds-add:active { transform: scale(.96); } .ds-add:focus-visible { outline: 2px dashed var(--wood-line, #6B4A2E); outline-offset: 3px; }"
+    },
+    {
+      "name": "Cadre de ruche",
+      "kind": "card",
+      "refersTo": "frame-card",
+      "description": "La carte de gamme : en-tête bois avec numéro pochoir, face tendue contenant trois lignes produit à vignette, note craie inclinée, pied à filet poussé en bas. La grille est en 2 colonnes — et non plus 4 — parce que la vignette de 64 px y laissait à peine 90 px au nom du produit ; 1 colonne sous 820 px. Les deux pieds de chaque rangée restent alignés (écart 0) ; l'alternance se lit sur les en-têtes, décalés de 30 px sur les cartes paires.",
+      "html": "<article class=\"ds-frame-card\"><header class=\"ds-frame-top\"><span class=\"ds-frame-num\">01</span><h3>Immunité</h3></header><div class=\"ds-frame-face\"><ul class=\"ds-frame-products\"><li><span class=\"ds-pthumb\"><img src=\"assets/photos/miel-immunite.jpg\" alt=\"\" width=\"56\" height=\"56\" loading=\"lazy\" decoding=\"async\"></span><div><b>Miel Immunité</b><small>250&nbsp;g · lot n°&nbsp;12</small></div><span class=\"ds-price\">26,90&nbsp;€</span><button class=\"ds-add\" aria-label=\"Ajouter Miel Immunité au panier\">+</button></li></ul><p class=\"ds-chalk\">le cadre le plus demandé</p></div><footer><a class=\"ds-frame-all\" href=\"#\">Tout le cadre Immunité</a></footer></article>",
+      "css": ".ds-frame-card { display: flex; flex-direction: column; background: var(--paper-2, #FDFBF4); border: 2px solid var(--line, #E8DFD0); border-radius: 12px; overflow: hidden; transition: transform .5s cubic-bezier(.16,1,.3,1), box-shadow .5s cubic-bezier(.16,1,.3,1), border-color .5s cubic-bezier(.16,1,.3,1); } .ds-frame-card:hover, .ds-frame-card:focus-within { transform: translateY(-14px); box-shadow: 0 28px 56px rgba(0,0,0,.24); border-color: var(--wood-line, #6B4A2E); } .ds-frame-top { display: flex; align-items: baseline; gap: 12px; background: var(--wood, #8A5F34); color: var(--paper, #F7F2E7); padding: 15px 20px; border-bottom: 1px solid var(--wood-line, #6B4A2E); } .ds-frame-num { font-family: var(--font-display, 'Zilla Slab', Georgia, serif); font-weight: 700; font-size: 21px; color: var(--wax, #F0E2A8); letter-spacing: .06em; } .ds-frame-top h3 { margin: 0; font-family: var(--font-display, 'Zilla Slab', Georgia, serif); font-size: 21px; font-weight: 700; letter-spacing: .02em; line-height: 1.08; } .ds-frame-face { flex: 1 1 auto; padding: 8px 20px 6px; background: linear-gradient(180deg, rgba(217,153,43,.07), rgba(217,153,43,0) 44%), var(--paper-2, #FDFBF4); transition: background .5s cubic-bezier(.16,1,.3,1); } .ds-frame-products { list-style: none; margin: 0; padding: 0; } .ds-frame-products li { display: flex; align-items: center; gap: 12px; padding: 15px 0; border-bottom: 1px solid var(--line, #E8DFD0); } .ds-frame-products li:last-child { border-bottom: none; } .ds-frame-products b { display: block; font-size: 16.5px; line-height: 1.3; } .ds-frame-products small { display: block; font-size: 14px; color: var(--ink-soft, #4A3D2A); margin-top: 2px; } .ds-price { font-weight: 700; font-size: 17px; font-variant-numeric: tabular-nums; white-space: nowrap; } .ds-chalk { margin: 2px 0 14px; padding-top: 4px; font-family: var(--font-hand, 'Kalam', cursive); font-size: 19px; color: var(--chalk, #6E5F42); transform: rotate(-1.2deg); letter-spacing: .02em; } .ds-frame-card footer { border-top: 1px solid var(--line, #E8DFD0); padding: 0 20px; margin-top: auto; } .ds-frame-all { display: inline-flex; align-items: center; gap: 8px; padding: 13px 0; color: var(--ink-soft, #4A3D2A); font-weight: 700; font-size: 15.5px; text-decoration: underline; text-decoration-color: var(--wood-line, #6B4A2E); text-underline-offset: 5px; text-decoration-thickness: 1.5px; } .ds-frame-all::after { content: \"→\"; transition: transform .3s cubic-bezier(.16,1,.3,1); } .ds-frame-all:hover { color: var(--ink, #221A10); text-decoration-color: var(--honey-deep, #985C0E); } .ds-frame-all:hover::after { transform: translateX(5px); }"
+    },
+    {
+      "name": "Vignette produit",
+      "kind": "custom",
+      "refersTo": "product-thumb",
+      "description": "L'unique image du monde : un carré de 64 px (52 px en garde-manger) en tête de chaque ligne produit — 12 dans les cadres, 5 dans la liste. flex: none, donc la boîte ne bouge jamais ; c'est le texte qui cède (min-width: 0). Quand la photo manque ou échoue, app.js pose .pthumb--vide et la vignette affiche la goutte de miel du jeton --drop. Le alt=\"\" est volontaire : le nom du produit est écrit en clair juste à côté, un alt le redirait au lecteur d'écran.",
+      "html": "<span class=\"ds-pthumb\"><img src=\"assets/photos/miel-immunite.jpg\" alt=\"\" width=\"56\" height=\"56\" loading=\"lazy\" decoding=\"async\"></span><div class=\"ds-prod-info\"><b>Miel Immunité</b><small>250 g · lot n°&nbsp;12</small></div>",
+      "css": ".ds-pthumb { flex: none; width: 64px; height: 64px; border-radius: 10px; overflow: hidden; background: var(--wax, #F0E2A8); border: 1px solid var(--line, #E8DFD0); display: flex; align-items: center; justify-content: center; position: relative; } .ds-pthumb img { width: 100%; height: 100%; object-fit: cover; display: block; position: relative; z-index: 1; } .ds-pthumb--sm { width: 52px; height: 52px; border-radius: 9px; } .ds-pthumb--vide img { display: none; } .ds-pthumb--vide::after { content: \"\"; position: absolute; inset: 0; background: var(--honey-deep, #985C0E); opacity: .34; -webkit-mask: var(--drop) center / 23px 29px no-repeat; mask: var(--drop) center / 23px 29px no-repeat; } .ds-pthumb--sm::after { -webkit-mask-size: 19px 24px; mask-size: 19px 24px; }"
+    },
+    {
+      "name": "Pastille de choix (diagnostic)",
+      "kind": "chip",
+      "refersTo": "choice-pill",
+      "description": "Réponse du diagnostic sur bande encre. La bordure bois clair est dimensionnée pour le panneau --ink-2 (4,11:1), pas pour le texte.",
+      "html": "<button class=\"ds-choice\">La respiration</button>",
+      "css": ".ds-choice { background: transparent; color: var(--paper, #F7F2E7); border: 1.5px solid var(--wood-2, #A67D4E); border-radius: 999px; font-family: var(--font-body, 'Cabin', sans-serif); font-size: 17px; font-weight: 700; padding: 11px 22px; cursor: pointer; transition: border-color .3s, background .3s, transform .3s cubic-bezier(.16,1,.3,1); } .ds-choice:hover { border-color: var(--honey-glow, #E8B440); background: rgba(217,153,43,.18); transform: translateY(-2px); } .ds-choice:focus-visible { outline: 2px dashed var(--wood-line, #6B4A2E); outline-offset: 3px; }"
+    },
+    {
+      "name": "Pastille d'étape",
+      "kind": "chip",
+      "refersTo": "step-badge",
+      "description": "Repère de durée de la fabrique — J, J+2, J+2 → J+42, J+45. Cerclé de bois foncé, posé au-dessus du titre de l'étape.",
+      "html": "<span class=\"ds-step-badge\">J+2 → J+42</span>",
+      "css": ".ds-step-badge { display: inline-block; background: var(--paper, #F7F2E7); border: 2px solid var(--wood-line, #6B4A2E); border-radius: 999px; font-family: var(--font-display, 'Zilla Slab', Georgia, serif); font-weight: 700; font-size: 19px; line-height: 1.08; padding: 9px 18px; color: var(--wood-line, #6B4A2E); white-space: nowrap; }"
+    },
+    {
+      "name": "Panneau de diagnostic",
+      "kind": "custom",
+      "refersTo": "diag-panel",
+      "description": "Le journal de la ruche : une question à la fois, lignes tapées avec curseur, réponses en pastilles, résultat en bandeau papier.",
+      "html": "<div class=\"ds-diag-panel\"><div class=\"ds-diag-lines\"><p class=\"ds-q\">Quel cadre cherchez-vous ?</p><p class=\"ds-a\">l'immunité</p><p class=\"ds-q ds-cursor\">Sous quelle forme le préférez-vous ?</p></div><div class=\"ds-diag-choices\"><button class=\"ds-choice\">Un miel</button><button class=\"ds-choice\">Une huile</button><button class=\"ds-choice\">Des gélules</button></div></div>",
+      "css": ".ds-diag-panel { background: var(--ink-2, #2E2414); border: 1.5px solid var(--wood, #8A5F34); border-radius: 12px; padding: clamp(32px, 4vw, 48px); min-height: 260px; box-shadow: 0 24px 56px rgba(0,0,0,.45); } .ds-diag-lines { font-size: 18.5px; line-height: 1.7; font-family: var(--font-body, 'Cabin', sans-serif); } .ds-diag-lines .ds-q { color: var(--paper, #F7F2E7); font-weight: 700; margin: 0 0 6px; } .ds-diag-lines .ds-q::before { content: \"› \"; color: var(--honey-glow, #E8B440); } .ds-diag-lines .ds-a { color: var(--chalk-dark, #F2EBDD); margin: 0 0 6px; } .ds-diag-lines .ds-a::before { content: \"→ \"; color: var(--honey-glow, #E8B440); } .ds-cursor::after { content: \"▌\"; color: var(--honey, #D9992B); margin-left: 2px; animation: ds-blink 1s steps(1) infinite; } @keyframes ds-blink { 50% { opacity: 0; } } .ds-diag-choices { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; } .ds-choice { background: transparent; color: var(--paper, #F7F2E7); border: 1.5px solid var(--wood-2, #A67D4E); border-radius: 999px; font-family: var(--font-body, 'Cabin', sans-serif); font-size: 17px; font-weight: 700; padding: 11px 22px; cursor: pointer; transition: border-color .3s, background .3s, transform .3s cubic-bezier(.16,1,.3,1); } .ds-choice:hover { border-color: var(--honey-glow, #E8B440); background: rgba(217,153,43,.18); transform: translateY(-2px); } .ds-choice:focus-visible { outline: 2px dashed var(--wood-line, #6B4A2E); outline-offset: 3px; }"
+    },
+    {
+      "name": "Tiroir panier",
+      "kind": "nav",
+      "refersTo": "cart-drawer",
+      "description": "Panneau latéral droit de 430 px : chapeau bois, lignes de produit, jauge de livraison offerte, sous-total, bouton pleine largeur.",
+      "html": "<aside class=\"ds-cart\"><header class=\"ds-cart-head\"><h2>Votre cadre</h2></header><div class=\"ds-cart-foot\"><div class=\"ds-ship\"><p>Plus que <b>12,00 €</b> pour la livraison offerte</p><div class=\"ds-ship-bar\"><span style=\"width:62%\"></span></div></div><p class=\"ds-cart-total\"><span>Sous-total</span><b>67,00 €</b></p><button class=\"ds-btn-primary ds-cart-order\">Passer commande</button></div></aside>",
+      "css": ".ds-cart { width: min(430px, 94vw); background: var(--paper, #F7F2E7); color: var(--ink, #221A10); display: flex; flex-direction: column; box-shadow: -24px 0 56px rgba(34,26,16,.28); font-family: var(--font-body, 'Cabin', sans-serif); } .ds-cart-head { display: flex; align-items: center; justify-content: space-between; background: var(--wood, #8A5F34); color: var(--paper, #F7F2E7); padding: 20px 24px; border-bottom: 3px solid var(--wood-line, #6B4A2E); } .ds-cart-head h2 { margin: 0; font-family: var(--font-display, 'Zilla Slab', Georgia, serif); font-size: 25px; line-height: 1.08; } .ds-cart-foot { border-top: 2px solid var(--line, #E8DFD0); padding: 20px 24px 24px; background: var(--paper-2, #FDFBF4); } .ds-ship p { margin: 0 0 10px; font-size: 15px; color: var(--ink-soft, #4A3D2A); } .ds-ship p b { color: var(--honey-deep, #985C0E); } .ds-ship-bar { height: 8px; border-radius: 999px; background: var(--line, #E8DFD0); overflow: hidden; } .ds-ship-bar span { display: block; height: 100%; background: var(--honey, #D9992B); border-radius: 999px; transition: width .6s cubic-bezier(.16,1,.3,1); } .ds-cart-total { display: flex; justify-content: space-between; align-items: baseline; margin: 18px 0 16px; font-size: 18px; } .ds-cart-total b { font-family: var(--font-display, 'Zilla Slab', Georgia, serif); font-size: 26px; font-variant-numeric: tabular-nums; } .ds-cart-order { width: 100%; text-align: center; }"
+    },
+    {
+      "name": "Champ email du bulletin",
+      "kind": "input",
+      "refersTo": "newsletter-field",
+      "description": "Seul champ du monde, posé au centre du massif encre du bulletin. L'erreur est parlée (toast + aria-invalid), jamais peinte.",
+      "html": "<input class=\"ds-field\" type=\"email\" placeholder=\"votre@email.fr\" aria-label=\"Votre adresse email\">",
+      "css": ".ds-field { width: min(340px, 100%); background: var(--wood-line, #6B4A2E); color: var(--paper, #F7F2E7); border: 1.5px solid var(--chalk-dark, #F2EBDD); border-radius: 10px; font-family: var(--font-body, 'Cabin', sans-serif); font-size: 17px; line-height: 1.6; padding: 14px 18px; caret-color: var(--honey-deep, #985C0E); } .ds-field::placeholder { color: var(--chalk-dark, #F2EBDD); opacity: 1; } .ds-field:focus-visible { outline: 2px dashed var(--honey-glow, #E8B440); outline-offset: 3px; } .ds-field[aria-invalid=\"true\"] { border-color: var(--honey-glow, #E8B440); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "La Ruche Ouverte",
+    "overview": "La boutique n'est pas une grille de produits : c'est une ruche en coupe, vue de face, dont chaque cadre numéroté porte un besoin. Le sol de la page est du papier cire ; les temps forts de la lecture sont des bandes architecturales profondes — encre brun ruche, toiture bois — posées sur ce sol comme des pièces rapportées. Le visiteur soulève un cadre, la ruche répond, le pot tombe dans le panier sans quitter la page. Refus confirmé : la grille crème + serif + photo de pot que livrent par défaut toutes les boutiques de miel, concurrent compris. Exécution épurée — aplats nets, blanc généreux, une idée par écran, aucune dentelle rustique.\n\nLe monde tient sur trois matières et rien d'autre. Le papier cire est le sol, jamais une décoration. Le bois est exclusivement structurel : en-tête, pied, chants de cadre, filets de transition — il ne porte jamais un aplat large ni un accent. Le miel est le seul saturé de la page et il vit en aplats : bouton, pastille, opercule, filet qui coule, jauge de livraison. La craie n'est pas une couleur de texte : c'est une voix de marge, manuscrite, posée de biais, qui commente sans jamais prendre le rôle d'un titre.\n\nLa profondeur ne vient pas de l'ombre mais de l'alternance : bande papier / bande encre / bande papier. Les rares ombres portées sont réservées aux objets réellement posés — la ruche du premier écran, la carte soulevée au survol, le tiroir panier. Un seul moment signé : le filet de miel du cadre soulevé, 4,8 s, qui croît puis lâche sa goutte.\n\nUne seule bande fait exception au sol papier, et c'est la première : le hero est une bande photographique pleine largeur sous un voile sombre — une photo de geste, des mains qui soulèvent un cadre de ruche, c'est-à-dire la métaphore du site montrée plutôt qu'écrite. Le voile n'y est pas un réglage esthétique mais une contrainte mesurée : deux dégradés croisés dont le contraste a été relevé sur le rendu réel, texte masqué, et qui doit tenir ≥ 4,5:1 même sur une photo entièrement blanche. Quatre ombres de lisibilité et un filet clair ont été extraits des valeurs en dur pour l'occasion — c'est cette extraction, et non un changement d'apparence, qui a ramené le détecteur de 3 constats design-system-color à 0.",
+    "keyCharacteristics": [
+      "Une première bande photographique pleine largeur sous un voile sombre mesuré — le seul endroit du monde où le fond n'est pas du papier, et le seul où le contraste dépend d'une garantie chiffrée (≥ 4,5:1 même sur une photo entièrement blanche) plutôt que d'un aplat.",
+      "Sol papier cire continu, interrompu par des bandes encre et deux bandes bois, chaque transition marquée d'une bordure bois de 3 px.",
+      "Un accent unique — le miel — employé en aplats, avec deux déclinaisons textuelles strictement réparties clair / sombre.",
+      "Trois voix typographiques : Zilla Slab affirme, Cabin explique, Kalam annote de biais (rotate(-1.2deg) à -4deg).",
+      "Aucun eyebrow, aucune pastille de section, aucun filet décoratif : un titre de section va directement au h2, suivi de son chapeau.",
+      "Composants pris dans le vocabulaire de la ruche : cadres numérotés au pochoir, opercule de cire, tiroir panier, diagnostic qui imprime ligne à ligne.",
+      "Mouvement parcimonieux et honnête : une révélation, un filet, aucune animation d'ambiance."
+    ],
+    "rules": [
+      { "name": "La Règle du Miel", "body": "Le miel est un aplat, jamais un corps de texte sur clair. Un seul jeton saturé (#D9992B) pour toutes les surfaces ; dès qu'il faut écrire en miel, on change de jeton selon le fond, jamais la valeur du jeton lui-même. Paires autorisées : --honey en aplat seulement ; --honey sur --paper = 2,20:1, jamais ; --honey-deep sur --paper = 4,86:1 et sur --paper-2 = 5,24:1, oui ; --honey-glow sur --ink = 9,02:1 et sur --ink-2 = 8,00:1, oui ; --honey en texte sur --ink = 6,98:1 et sur --ink-2 = 6,20:1, toléré ponctuellement seulement (séparateur du bandeau, chapeau d'ardoise, curseur du diagnostic) ; --ink sur aplat --honey = 6,98:1, oui.", "section": "colors" },
+      { "name": "La Règle de la Craie", "body": "La craie est une voix de marge : notes de cadre, note de stock, libellé « Dans le cadre », panier vide. Elle n'est jamais un eyebrow, jamais un titre de section, jamais un chapeau de section. Ce monde n'a d'ailleurs aucun eyebrow : un h2 est suivi directement de son paragraphe. Ne pas en introduire, et surtout pas en craie.", "section": "colors" },
+      { "name": "La Règle du Bois Structurel", "body": "Le bois ne porte jamais un aplat large ni un accent ; il tient les bords — en-tête, pied, chapeaux de cadre, chants, traits de transition. Le seul texte qu'il accepte est --chalk-dark (4,70:1) ou --wax pour les numéros pochoir (4,29:1, corps 21px/700, donc au-dessus du seuil grand texte).", "section": "colors" },
+      { "name": "La Règle du Voile Mesuré", "body": "Le hero porte une photographie, et la lisibilité ne doit pas en dépendre. Le voile est donc traité comme une contrainte d'accessibilité chiffrée, pas comme un réglage esthétique : .hero--media::before superpose un dégradé horizontal 100deg (--veil-strong rgba(20,14,6,.68) côté texte → --veil-soft rgba(20,14,6,.44) côté ruche) et un dégradé vertical 180deg (rgba(20,14,6,.12) → rgba(20,14,6,.34)). Le contraste a été mesuré sur le rendu réel, texte masqué, en échantillonnant la luminance du fond sous chaque zone de texte : titre 6,53:1, chapeau 7,20:1, boutons 8,75:1, liste d'engagements 7,10:1, étiquettes de la ruche 8,14:1, puces produit 9,77:1 — seuil WCAG AA 4,5:1 partout. La règle tenue est : ≥ 4,5:1 même si la photo est remplacée par un cliché entièrement blanc. C'est cette garantie, et non la photo choisie, qui rend l'accessibilité du hero indépendante de l'image. Corollaire opérationnel : toute substitution de la photo du hero se paie d'une re-mesure, jamais d'un « ça a l'air de passer ». Le filet qui sépare la liste d'engagements suit la même logique : --rule-on-media (rgba(242,235,221,.26), un --chalk-dark à 26 %), jamais --line, qui disparaîtrait sur clair comme sur sombre.", "section": "colors" },
+      { "name": "La Règle de la Bande Photographique", "body": ".hero porte le fond, .hero-inner porte la grille. Les deux responsabilités ne se mélangent pas : le fond, la photographie, le voile, le min-height clamp(520px, 70vh, 720px) et le padding horizontal clamp(20px, 4vw, 56px) appartiennent à la bande ; la grille minmax(0, 5fr) / minmax(0, 6fr), le max-width de 1360 px, la gouttière et le padding vertical appartiennent au conteneur interne, qui est centré. .diag et .bulletin suivent déjà exactement ce partage — la bande porte le fond, les marges et la respiration, le conteneur interne (.diag-inner, .bulletin-inner) porte la largeur utile et la colonne de contenu — et le respecter évite un faux positif du détecteur, qui voit sinon un padding horizontal sur un conteneur qui n'est pas la bande. Deux pièges y sont rattachés, payés une fois chacun. Un : la grille du hero a changé de porteur lors de la refonte en pleine largeur, et les règles responsives qui visaient encore .hero { grid-template-columns: 1fr } ont silencieusement cessé de s'appliquer — le contenu mobile est resté écrasé sur une colonne étroite, sans erreur ni avertissement ; toute future mise en page pleine largeur doit commencer par relire les media queries de l'ancien porteur. Deux : overflow: hidden et le min-height restent sur .hero ; les transférer au conteneur ferait déborder la photo de sa section.", "section": "layout" },
+      { "name": "La Règle de l'Ombre de Lisibilité", "body": "Une ombre posée sous un texte n'est légitime que dans un seul cas : le texte recouvre une image dont on ne maîtrise pas la luminance. Les quatre jetons --shadow-title (0 2px 24px rgba(0,0,0,.45)), --shadow-ink (0 1px 14px rgba(0,0,0,.50)), --shadow-action (0 12px 30px rgba(0,0,0,.42)) et --shadow-object (0 22px 44px rgba(0,0,0,.50)) n'existent que pour le hero, et ils n'ont aucun droit de sortie : poser --shadow-title sous un titre de section sur papier ajouterait une ombre décorative là où la règle du plat par défaut l'interdit. Ces jetons ont été extraits de valeurs écrites en dur — c'est cette extraction qui a ramené le détecteur de 3 constats design-system-color à 0. Corollaire : ces ombres ne dispensent pas du voile ; elles rattrapent un contraste marginal, elles ne remplacent pas la garantie ≥ 4,5:1 — une ombre portée ne se mesure pas, un voile si.", "section": "elevation" },
+      { "name": "La Règle des Trois Voix", "body": "Zilla Slab affirme (titres, noms, numéros), Cabin explique (corps, étiquettes, boutons), Kalam annote (marges, états vides, confirmations). Aucune ne prend le rôle d'une autre. Un paragraphe de corps en Zilla ou une note de marge en Cabin casse le monde plus sûrement qu'un changement de couleur.", "section": "typography" },
+      { "name": "La Règle du Fichier Redistribuable", "body": "Les trois familles sont sous SIL OFL 1.1 et auto-hébergées en woff2 — 12 fichiers sous assets/fonts/, sous-ensembles latin et latin-ext, font-display: swap, aucune requête vers un CDN de polices. C'est une contrainte de redistribution, pas un détail de performance : les remplaçants propriétaires copiés du système (Rockwell/Monotype, Corbel, Inkfree/Microsoft) ont été retirés. Les piles ne conservent que des noms de repli locaux ; aucun fichier propriétaire n'est distribué. Corollaire assumé : aucun italique n'étant livré, le « et » du wordmark est une oblique synthétisée par le navigateur.", "section": "typography" },
+      { "name": "La Règle des Unités", "body": "Un nombre et son unité sont un seul mot : toutes les mentions chiffrées du monde sont liées par une espace insécable (U+00A0) — 40 j, n° 12, 1re pression, 250 g, 100 ml, 60 gélules, 26,90 € — soit 28 occurrences relevées dans index.html. C'est ce qui empêche un « j » orphelin en début de ligne et un « € » de tomber loin de son montant. Toute nouvelle mention chiffrée s'écrit avec une insécable, y compris dans les aria-label et dans les chaînes produites par app.js. Corollaire : font-variant: small-caps ne s'applique jamais à un symbole d'unité, sans quoi 250 g deviendrait 250 G, qui se lit comme un gigaoctet. C'est la raison exacte pour laquelle .stock-fmt ne porte plus les petites capitales ; les cinq autres emplois du monde (bandeau d'annonce, navigation, « Dans le cadre », libellé du résultat, intitulés du socle) portent des mots et sont conservés.", "section": "typography" },
+      { "name": "La Règle de Grille des Cadres", "body": ".frames porte grid-template-columns: repeat(2, minmax(0, 1fr)), gap: clamp(20px, 2.4vw, 34px) et align-items: stretch ; les cartes paires (nth-child(2), nth-child(4)) reçoivent margin-top: 30px. L'alternance se lit sur les en-têtes, et les deux pieds de chaque rangée restent rigoureusement alignés (écart 0) parce que l'étirement absorbe le décalage dans la hauteur de chaque carte. Sous 820 px, la grille passe en colonne unique et nth-child(even) retombe à margin-top: 0. Pourquoi 2 et non 4 : à 1440 px de fenêtre une carte 4-up ne dispose que d'environ 290 px, dont 64 px de vignette et 12 px de gouttière interne, ce qui ramène la colonne de texte à environ 90 px — huit à dix caractères par ligne, et des noms de produit sur trois à cinq lignes. En 2-up la même carte fait environ 607 px. Le seuil de bascule est 820 px (et non plus 760 px, qui était le seuil de la colonne unique de texte) : c'est la largeur minimale pour loger vignette + nom + prix + pastille sans tronquer. La règle 4-up est abrogée et ne doit pas revenir : la densité se paie en noms coupés. Ce qui reste vrai de la décision d'origine : l'invariant n'a jamais été une valeur en pixels ni quatre pieds d'une ligne unique, mais l'égalité des pieds à l'intérieur d'une rangée. Les relevés de la passe 4-up (en-têtes 1335/1365/1335/1365, pieds 1791 ×4, bas de carte 1845 ×4) sont conservés comme histoire de la décision, pas comme cotes.", "section": "layout" },
+      { "name": "La Règle de la Vignette qui ne casse jamais la grille", "body": "Chaque ligne produit — les 12 des cadres et les 5 du garde-manger — ouvre sur sa vignette .pthumb (64 px, rayon 10 px, fond --wax, bordure 1 px --line) ou .pthumb--sm (52 px, rayon 9 px) dans la liste. Une vignette manquante, lente ou cassée ne change ni la hauteur de la ligne, ni la largeur de la colonne, ni le nombre de colonnes : la boîte est dimensionnée par le CSS (flex: none), le repli --vide remplit exactement la même boîte, et c'est le conteneur de texte (min-width: 0) qui cède. app.js pose .pthumb--vide soit immédiatement si l'image est déjà résolue avec naturalWidth === 0, soit à l'événement error ({ once: true }) ; la règle CSS masque alors l'img et fait apparaître en ::after un aplat --honey-deep à opacity .34 masqué par le jeton --drop (la goutte de miel, data-URI SVG déclaré dans :root, employé exclusivement comme masque CSS — 23px 29px, 19px 24px en compact — jamais comme background-image : seul son alpha compte, et la goutte prend la couleur du fond qui la porte). Le alt=\"\" des 17 vignettes est volontaire et ne doit pas être « corrigé » : le nom du produit est écrit en clair juste à côté et l'aria-label du bouton voisin le redit, un alt de plus ferait lire la même chose deux fois au lecteur d'écran. Sous 520 px la paire se réduit à 54 / 46 px. Les attributs width/height (56 × 56) ne sont pas la taille d'affichage : ils réservent le rapport d'aspect avant chargement.", "section": "components" },
+      { "name": "Les notes craie ne sont pas alignées", "body": "Conséquence assumée de la règle de grille : .frame-face s'étire (flex: 1 1 auto) alors que la note craie reste dans le flux du contenu. L'écart entre la note craie et le haut du pied de carte varie donc d'une carte à l'autre — c'est le fait à retenir. Les valeurs chiffrées (91/39/48/17 px, hauteurs de carte 510/480/510/480) appartiennent à la géométrie 4-up et ne sont plus des cotes : en 2-up, quatre cartes font deux rangées et le régime d'écart change. L'effet reste le plus visible en fenêtre étroite — c'est là que la carte la plus courte d'une rangée creuse un vide entre sa dernière ligne produit et sa note craie, avant que l'étirement ne rattrape le pied — et ce régime commence désormais dès 820 px, la bascule ayant été remontée. Ancrer la note craie au pied est une décision séparée : ne pas revenir sur l'alignement des pieds pour corriger ce creux.", "section": "layout" },
+      { "name": "La Règle du Plat par Défaut", "body": "Une surface est plate au repos. L'ombre est une réponse à l'état (survol, focus, ouverture) ou la marque d'un objet physiquement posé — jamais une décoration de mise en page. Un encadré qui reçoit une ombre sans changer d'état a été mal compris.", "section": "elevation" },
+      { "name": "La Règle de la Bande Sans Ombre", "body": "Aucune bande encre ou bois ne porte d'ombre interne ni externe : leur profondeur est tonale, marquée par une bordure bois de 3 px. Seule exception : le halo radial miel (radial-gradient(1200px 520px at 50% -90px, rgba(217,153,43,.16), transparent 62%)) qui éclaire le haut de la bande diagnostic — c'est de la lumière, pas de l'ombre.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do poser chaque bande profonde sur le sol papier avec une bordure bois de 3 px (--wood-line sous la toiture et au-dessus du socle, --wood autour du diagnostic) : c'est la charnière du rythme.",
+      "Do vérifier toute intention de couleur contre le tableau de la Règle du Miel : aplats en --honey, texte clair en --honey-deep, texte sombre en --honey-glow.",
+      "Do garder les deux pieds de chaque rangée de cadre alignés (align-items: stretch + 30 px sur les cartes paires) — l'alternance se lit sur les en-têtes, l'assise sur les pieds.",
+      "Do laisser les cadres en 2 colonnes et ne basculer à 1 colonne que sous 820 px : c'est la largeur minimale pour loger vignette + nom + prix + pastille sans couper les noms.",
+      "Do donner à chaque ligne produit sa vignette (64 px, 52 px au garde-manger) — les 17 lignes en portent une, aucune n'est optionnelle.",
+      "Do garder flex: none sur .pthumb et min-width: 0 sur le conteneur de texte : c'est ce couple qui garantit qu'une vignette ne casse jamais la grille.",
+      "Do laisser le repli --vide remplir exactement la boîte de la vignette — une photo manquante ne doit ni vider la ligne, ni la rétrécir.",
+      "Do écrire les nombres et leur unité avec une espace insécable (40 j, n° 12, 1re pression, 250 g) dans le HTML comme dans les chaînes produites par app.js.",
+      "Do laisser le line-height: 1.6 explicite dans .btn : il égalise les <a> et les <button> à 59 px.",
+      "Do placer toute nouvelle géométrie de pastille dans .add:not(.btn), jamais dans .add.",
+      "Do écrire les notes en Kalam, inclinées (-0.8deg à -4deg), en --chalk sur papier et --chalk-dark sur encre ou bois.",
+      "Do limiter le corps à 68 ch et le chapeau du hero à 36 ch, même dans une colonne large.",
+      "Do servir les trois familles depuis assets/fonts/ en woff2 OFL, avec font-display: swap.",
+      "Do respecter prefers-reduced-motion et l'argument ?static : les deux doivent aboutir au même monde immobile et complet.",
+      "Do donner un aria-label explicite à chaque cadre, chaque pastille d'ajout et chaque contrôle de quantité — les libellés visibles sont des glyphes.",
+      "Do lire l'échelle typographique par rôle, et non comme une liste de 27 nombres : un pas sans rôle est un pas à supprimer, pas à documenter.",
+      "Do lire le contraste du hero sur le rendu réel, texte masqué, en échantillonnant la luminance sous chaque zone de texte — et garantir ≥ 4,5:1 sur une photo entièrement blanche avant de valider un cliché.",
+      "Do laisser le padding horizontal sur .hero et le padding vertical sur .hero-inner : c'est la convention des bandes pleine largeur (.diag, .bulletin-inner), et la déplacer produit un faux positif du détecteur.",
+      "Do relire les media queries de l'ancien porteur chaque fois qu'une grille change de conteneur : une règle qui ne matche plus ne produit ni erreur ni avertissement, elle cesse simplement d'agir.",
+      "Do inverser les couleurs du hero par le jeu de règles .hero--media …, jamais par des exceptions locales : c'est ce qui permet de retrouver en un seul endroit tout ce qui est posé sur la photo.",
+      "Do re-mesurer le voile et le cadrage à chaque substitution de photographie : la lisibilité du premier écran ne doit pas dépendre du cliché."
+    ],
+    "donts": [
+      "Don't mettre du miel en texte sur papier : --honey sur --paper tombe à 2,20:1, c'est la seule interdiction absolue de la palette.",
+      "Don't ajouter une ombre à une bande, ni utiliser une ombre comme séparateur — la séparation se fait par la bordure bois de 3 px ou par un filet --line.",
+      "Don't employer la craie comme eyebrow ou comme titre de section : ce monde n'a pas d'eyebrow, un h2 va directement à son chapeau.",
+      "Don't étendre l'usage toléré de --honey en texte sur encre (séparateur du bandeau, chapeau d'ardoise, curseur du diagnostic) au corps de texte ou aux liens.",
+      "Don't réintroduire la grille des cadres en 4-up : les vignettes y ramènent les noms de produit à trois à cinq lignes. La densité se paie en noms coupés.",
+      "Don't « corriger » le alt=\"\" des vignettes en alt=\"Nom du produit\" : le nom est déjà écrit juste à côté et l'aria-label du bouton le redit — un alt de plus ferait lire la même chose trois fois.",
+      "Don't poser font-variant: small-caps sur un symbole d'unité : 250 g deviendrait 250 G. C'est la raison pour laquelle .stock-fmt ne la porte plus.",
+      "Don't promouvoir les rayons 8px et 9px en pas génériques, ni les aligner sur 10 px : ce sont deux rayons d'objet (lien d'évitement, vignette compacte), nommés pour ça.",
+      "Don't transformer le garde-manger en cartes : c'est une liste à filets, avec un simple glissement de 12 px au survol — la vignette y est simplement plus discrète (52 px), pas plus encadrée.",
+      "Don't réintroduire un fichier de fonte propriétaire (Rockwell/Monotype, Corbel, Inkfree/Microsoft) ni un appel à un CDN de polices.",
+      "Don't corriger le creux des notes craie en revenant sur l'alignement des pieds de cadre — c'est une décision distincte, à traiter dans .frame-face si elle est un jour traitée.",
+      "Don't ajouter un second accent saturé, un dégradé décoratif ou un motif hexagonal : la ruche est un objet dessiné, pas un papier peint.",
+      "Don't précipiter les durées : la fabrique affiche J, J+2, J+2 → J+42, J+45, et aucune formulation ne doit promettre plus vite.",
+      "Don't alléger, retoucher ou déplacer le voile du hero « pour voir la photo » : le voile est une garantie de contraste mesurée (≥ 4,5:1 sur photo blanche), pas un réglage d'ambiance. Une photo qui « mériterait » moins de voile est une photo à remplacer.",
+      "Don't poser --line, --wood-line ou --chalk sur une photographie : sur une image claire comme sur une image sombre, ces jetons disparaissent. Sur media, le seul filet est --rule-on-media, et le seul texte secondaire --chalk-dark.",
+      "Don't faire sortir les ombres du hero de leur bande : --shadow-title, --shadow-ink, --shadow-action et --shadow-object n'existent que pour un texte ou un objet posé sur une image. Ailleurs, la règle du plat par défaut reprend tous ses droits.",
+      "Don't déplacer overflow: hidden ni le min-height de .hero vers .hero-inner : le rognage et la hauteur minimale appartiennent à la bande, qui seule porte le fond. Les transférer au conteneur reviendrait à faire déborder la photo de sa section."
+    ]
+  }
+}

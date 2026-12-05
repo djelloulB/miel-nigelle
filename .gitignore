@@ -1,0 +1,18 @@
+# Dossier de déploiement généré — voir METTRE-EN-LIGNE.md pour le régénérer
+_en-ligne/
+
+# Fichiers de travail temporaires (planches de contact, sondes, captures)
+_tmp_*/
+_hero/
+_debug*.html
+_probe.html
+_geo.html
+_cap.html
+_bgonly.html
+_bg.png
+_canvas.png
+
+# Système
+Thumbs.db
+desktop.ini
+.DS_Store

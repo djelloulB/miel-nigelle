@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miels et Nigelle — Chaque besoin a son cadre</title>
+<meta name="description" content="Miels bruts, nigelle d'Éthiopie et préparations infusées quarante jours, rangés comme dans une ruche. Soulevez le cadre de votre besoin.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#cadres">Aller aux cadres</a>
+
+<!-- ═══ bandeau ═══ -->
+<p class="announce">Livraison offerte dès 79&nbsp;€&nbsp;<span aria-hidden="true">·</span>&nbsp;Récolte 2025, lots numérotés</p>
+
+<!-- ═══ la toiture ═══ -->
+<header class="roof" id="haut">
+  <a class="wordmark" href="#haut" aria-label="Miels et Nigelle — accueil">
+    <svg class="drop" viewBox="0 0 24 30" aria-hidden="true"><path d="M12 1.5 C12 1.5 4 11 4 18 a8 8 0 0 0 16 0 C20 11 12 1.5 12 1.5 Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 18.5 a3.5 3.5 0 0 0 3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <span>Miels <i>et</i> Nigelle</span>
+  </a>
+  <nav class="nav" aria-label="Navigation principale">
+    <a href="#cadres">Les cadres</a>
+    <a href="#miels">Miels bruts</a>
+    <a href="#diagnostic">Diagnostic</a>
+    <a href="#process">La fabrique</a>
+    <a href="#questions">Questions</a>
+  </nav>
+  <button class="cart-btn" id="cart-open" aria-haspopup="dialog">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8 h16 l-1.6 11.2 a2 2 0 0 1 -2 1.8 H7.6 a2 2 0 0 1 -2 -1.8 Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.5 10 V6.5 a3.5 3.5 0 0 1 7 0 V10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+    <span>Panier</span>
+    <b class="cart-count" id="cart-count">0</b>
+  </button>
+</header>
+
+<main>
+<!-- ═══ le corps ouvert ═══ -->
+<section class="hero hero--media" aria-labelledby="hero-titre">
+  <div class="hero-inner">
+  <div class="hero-copy">
+    <h1 id="hero-titre">Chaque besoin<br>a son <strong>cadre</strong>.</h1>
+    <p class="lede">Miels bruts, nigelle d'Éthiopie et préparations infusées quarante jours&nbsp;: rangés comme dans une ruche. Soulevez un cadre, le produit de votre besoin est dedans.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#diagnostic">Trouver mon cadre</a>
+      <a class="ghost" href="#miels">Voir les miels bruts</a>
+    </div>
+    <ul class="proof" aria-label="Engagements">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 C12 3 6 10 6 15 a6 6 0 0 0 12 0 C18 10 12 3 12 3 Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Miel brut, jamais chauffé</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 C7 17 4 12 5 7 c5 -1 9 1 11 4 M12 21 c5 -4 8 -9 7 -14 -5 -1 -9 1 -11 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Nigelle 1<sup>re</sup> pression à froid</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 10 h16 M9 3 v4 M15 3 v4" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>Lots numérotés et datés</li>
+    </ul>
+  </div>
+
+  <div class="hero-hive">
+    <svg id="hive" viewBox="0 0 560 520" role="img" aria-label="Une ruche ouverte dont trois cadres portent les mentions Immunité, Respiration et Digestion. Le cadre Respiration est soulevé et laisse couler un filet de miel.">
+      <ellipse class="hive-shadow" cx="280" cy="470" rx="206" ry="19"/>
+      <!-- toit -->
+      <path class="roof-shape" d="M104 100 L280 38 L456 100 L444 126 L116 126 Z"/>
+      <path class="roof-line" d="M280 38 L280 126 M192 74 L204 126 M368 74 L356 126"/>
+      <!-- corps -->
+      <rect class="hive-body" x="118" y="126" width="324" height="320" rx="10"/>
+      <path class="plank" d="M118 236 H442 M118 346 H442"/>
+      <!-- cadre 01 -->
+      <g class="hframe" data-frame="immunite" tabindex="0" role="button" aria-label="Soulever le cadre Immunité">
+        <rect class="fwood" x="146" y="152" width="76" height="264" rx="8"/>
+        <rect class="fwax" x="156" y="188" width="56" height="218" rx="4"/>
+        <text class="fnum" x="184" y="178">01</text>
+        <g class="drip-wrap">
+          <path class="drip" d="M184 406 v32"/>
+          <path class="drop-end" d="M184 436 c 7 9 7 15 0 15 c -7 0 -7 -6 0 -15 z"/>
+        </g>
+      </g>
+      <!-- cadre 02 — soulevé -->
+      <g class="hframe lifted" data-frame="respiration" tabindex="0" role="button" aria-label="Soulever le cadre Respiration">
+        <rect class="fwood" x="242" y="152" width="76" height="264" rx="8"/>
+        <rect class="fwax" x="252" y="188" width="56" height="218" rx="4"/>
+        <text class="fnum" x="280" y="178">02</text>
+        <g class="drip-wrap">
+          <path class="drip" d="M280 406 v32"/>
+          <path class="drop-end" d="M280 436 c 7 9 7 15 0 15 c -7 0 -7 -6 0 -15 z"/>
+        </g>
+      </g>
+      <!-- cadre 03 -->
+      <g class="hframe" data-frame="digestion" tabindex="0" role="button" aria-label="Soulever le cadre Digestion">
+        <rect class="fwood" x="338" y="152" width="76" height="264" rx="8"/>
+        <rect class="fwax" x="348" y="188" width="56" height="218" rx="4"/>
+        <text class="fnum" x="376" y="178">03</text>
+        <g class="drip-wrap">
+          <path class="drip" d="M376 406 v32"/>
+          <path class="drop-end" d="M376 436 c 7 9 7 15 0 15 c -7 0 -7 -6 0 -15 z"/>
+        </g>
+      </g>
+      <!-- plinthe -->
+      <rect class="base" x="104" y="440" width="352" height="14" rx="6"/>
+      <!-- annotation craie -->
+      <g class="chalk-note" id="note-toit">
+        <text x="18" y="60">toiture ouverte</text>
+        <path d="M152 68 C170 78 180 86 192 98" stroke-dasharray="4 5" fill="none"/>
+      </g>
+      <!-- étiquettes -->
+      <text class="flabel" x="184" y="486">Immunité</text>
+      <text class="flabel" x="280" y="486">Respiration</text>
+      <text class="flabel" x="376" y="486">Digestion</text>
+    </svg>
+
+    <div class="hero-chips" id="hero-chips" aria-live="polite">
+      <span class="chips-title">Dans le cadre <b id="chips-frame">Respiration</b>&nbsp;:</span>
+      <span class="chip-row" id="chip-row"></span>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- ═══ l'ardoise ═══ -->
+<p class="slate">Extraction à froid <i>·</i> infusion lente de quarante jours <i>·</i> mise en pot à la main <i>·</i> chaque pot porte son numéro de lot</p>
+
+<!-- ═══ les cadres ═══ -->
+<section class="cadres" id="cadres" aria-labelledby="cadres-titre">
+  <div class="section-head">
+    <h2 id="cadres-titre">Soulevez un cadre.</h2>
+    <p>La ruche est rangée par besoin, pas par rayon. Chaque cadre garde trois préparations&nbsp;: origine, lot et durée d'infusion affichés.</p>
+  </div>
+
+  <div class="frames">
+    <article class="frame-card" data-need="immunite">
+      <header class="frame-top"><span class="frame-num">01</span><h3>Immunité</h3></header>
+      <div class="frame-face">
+        <ul class="frame-products">
+          <li><span class="pthumb"><img src="assets/photos/miel-immunite.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><div class="prod-info"><b>Miel Immunité</b><small>250 g · lot n° 12</small></div><div class="prod-act"><span class="price">26,90&nbsp;€</span><button class="add" data-pid="miel-immunite" aria-label="Ajouter Miel Immunité au panier">+</button></div></li>
+          <li><span class="pthumb"><img src="assets/photos/miel-nigelle-moringa.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><div class="prod-info"><b>Miel Nigelle Moringa</b><small>200 g · infusion 40 j</small></div><div class="prod-act"><span class="price">24,90&nbsp;€</span><button class="add" data-pid="miel-nigelle-moringa" aria-label="Ajouter Miel Nigelle Moringa au panier">+</button></div></li>
+          <li><span class="pthumb"><img src="assets/photos/miel-nigelle-sidr.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><div class="prod-info"><b>Miel Nigelle Sidr</b><small>250 g · jujubier</small></div><div class="prod-act"><span class="price">34,90&nbsp;€</span><button class="add" data-pid="miel-nigelle-sidr" aria-label="Ajouter Miel Nigelle Sidr au panier">+</button></div></li>
+        </ul>
+        <p class="frame-chalk">le cadre le plus demandé</p>
+      </div>
+      <footer><a class="frame-all" href="#diagnostic">Tout le cadre Immunité</a></footer>
+    </article>
+
+    <article class="frame-card" data-need="respiration">
+      <header class="frame-top"><span class="frame-num">02</span><h3>Respiration</h3></header>
+      <div class="frame-face">
+        <ul class="frame-products">
+          <li><span class="pthumb"><img src="assets/photos/miel-eucalyptus.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><div class="prod-info"><b>Miel Eucalyptus</b><small>250 g · voies respiratoires</small></div><div class="prod-act"><span class="price">22,90&nbsp;€</span><button class="add" data-pid="miel-eucalyptus" aria-label="Ajouter Miel Eucalyptus au panier">+</button></div></li>
+          <li><span class="pthumb"><img src="assets/photos/miel-thym.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><div class="prod-info"><b>Miel de Thym</b><small>250 g · garrigue</small></div><div class="prod-act"><span class="price">18,90&nbsp;€</span><button class="add" data-pid="miel-thym" aria-label="Ajouter Miel de Thym au panier">+</button></div></li>
+          <li><span class="pthumb"><img src="assets/photos/miel-7-guerisons.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><div class="prod-info"><b>Miel des 7 guérisons</b><small>250 g · infusion 40 j</small></div><div class="prod-act"><span class="price">28,90&nbsp;€</span><button class="add" data-pid="miel-7-guerisons" aria-label="Ajouter Miel des 7 guérisons au panier">+</button></div></li>
+        </ul>
+        <p class="frame-chalk">doux pour la gorge</p>
+      </div>
+      <footer><a class="frame-all" href="#diagnostic">Tout le cadre Respiration</a></footer>
+    </article>
+
+    <article class="frame-card" data-need="digestion">
+      <header class="frame-top"><span class="frame-num">03</span><h3>Digestion</h3></header>
+      <div class="frame-face">
+        <ul class="frame-products">
+          <li><span class="pthumb"><img src="assets/photos/miel-citron-gingembre.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><div class="prod-info"><b>Miel Citron Gingembre Coco</b><small>250 g · zestes infusés</small></div><div class="prod-act"><span class="price">19,90&nbsp;€</span><button class="add" data-pid="miel-citron-gingembre" aria-label="Ajouter Miel Citron Gingembre Coco au panier">+</button></div></li>
+          <li><span class="pthumb"><img src="assets/photos/miel-nigelle-gingembre.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><div class="prod-info"><b>Miel Nigelle Gingembre</b><small>250 g · infusion 40 j</small></div><div class="prod-act"><span class="price">23,90&nbsp;€</span><button class="add" data-pid="miel-nigelle-gingembre" aria-label="Ajouter Miel Nigelle Gingembre au panier">+</button></div></li>
+          <li><span class="pthumb"><img src="assets/photos/prep-colon.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><div class="prod-info"><b>Préparation Côlon</b><small>200 g · lot n° 09</small></div><div class="prod-act"><span class="price">24,90&nbsp;€</span><button class="add" data-pid="prep-colon" aria-label="Ajouter Préparation Côlon au panier">+</button></div></li>
+        </ul>
+        <p class="frame-chalk">après les repas</p>
+      </div>
+      <footer><a class="frame-all" href="#diagnostic">Tout le cadre Digestion</a></footer>
+    </article>
+
+    <article class="frame-card" data-need="energie">
+      <header class="frame-top"><span class="frame-num">04</span><h3>Énergie &amp; soins</h3></header>
+      <div class="frame-face">
+        <ul class="frame-products">
+          <li><span class="pthumb"><img src="assets/photos/huile-nigelle.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><div class="prod-info"><b>Huile de Nigelle d'Éthiopie</b><small>100 ml · 1<sup>re</sup> pression</small></div><div class="prod-act"><span class="price">21,90&nbsp;€</span><button class="add" data-pid="huile-nigelle" aria-label="Ajouter Huile de Nigelle d'Éthiopie au panier">+</button></div></li>
+          <li><span class="pthumb"><img src="assets/photos/shilajit.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><div class="prod-info"><b>Shilajit</b><small>60 gélules · Himalaya</small></div><div class="prod-act"><span class="price">29,90&nbsp;€</span><button class="add" data-pid="shilajit" aria-label="Ajouter Shilajit au panier">+</button></div></li>
+          <li><span class="pthumb"><img src="assets/photos/huile-figue.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></span><div class="prod-info"><b>Huile de Figue de Barbarie</b><small>30 ml · soin visage</small></div><div class="prod-act"><span class="price">39,90&nbsp;€</span><button class="add" data-pid="huile-figue" aria-label="Ajouter Huile de Figue de Barbarie au panier">+</button></div></li>
+        </ul>
+        <p class="frame-chalk">pressée à froid, datée</p>
+      </div>
+      <footer><a class="frame-all" href="#diagnostic">Tout le cadre Énergie &amp; soins</a></footer>
+    </article>
+  </div>
+</section>
+
+<!-- ═══ le garde-manger ═══ -->
+<section class="miels" id="miels" aria-labelledby="miels-titre">
+  <div class="section-head">
+    <h2 id="miels-titre">Le garde-manger.</h2>
+    <p>Les miels bruts, tels qu'ils sortent du cadre : origine nommée, jamais chauffés, jamais mélangés.</p>
+  </div>
+
+  <ul class="stock">
+    <li class="stock-row">
+      <span class="pthumb pthumb--sm"><img src="assets/photos/miel-prairie.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+      <div class="stock-name"><b>Miel de prairie</b><span class="stock-origin">France · récolte 2025</span></div>
+      <span class="stock-fmt">200 g</span>
+      <span class="price">9,90&nbsp;€</span>
+      <button class="add" data-pid="miel-prairie" aria-label="Ajouter Miel de prairie au panier">+</button>
+    </li>
+    <li class="stock-row">
+      <span class="pthumb pthumb--sm"><img src="assets/photos/miel-blanc-kirghizstan.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+      <div class="stock-name"><b>Miel blanc du Kirghizstan</b><span class="stock-origin">haute montagne · crémeux</span></div>
+      <span class="stock-fmt">250 g</span>
+      <span class="price">27,90&nbsp;€</span>
+      <button class="add" data-pid="miel-blanc-kirghizstan" aria-label="Ajouter Miel blanc du Kirghizstan au panier">+</button>
+    </li>
+    <li class="stock-row">
+      <span class="pthumb pthumb--sm"><img src="assets/photos/miel-thym-2.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+      <div class="stock-name"><b>Miel de thym</b><span class="stock-origin">garrigue · ambré</span></div>
+      <span class="stock-fmt">250 g</span>
+      <span class="price">18,90&nbsp;€</span>
+      <button class="add" data-pid="miel-thym-2" aria-label="Ajouter Miel de thym au panier">+</button>
+    </li>
+    <li class="stock-row">
+      <span class="pthumb pthumb--sm"><img src="assets/photos/miel-mangue.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+      <div class="stock-name"><b>Miel mangue</b><span class="stock-origin">fruitier · rare</span></div>
+      <span class="stock-fmt">250 g</span>
+      <span class="price">21,90&nbsp;€</span>
+      <button class="add" data-pid="miel-mangue" aria-label="Ajouter Miel mangue au panier">+</button>
+    </li>
+    <li class="stock-row">
+      <span class="pthumb pthumb--sm"><img src="assets/photos/miel-sidr-1000.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+      <div class="stock-name"><b>Miel de Sidr « jujubier »</b><span class="stock-origin">lot n° 07 · le plus recherché</span></div>
+      <span class="stock-fmt">1000 g</span>
+      <span class="price">59,90&nbsp;€</span>
+      <button class="add" data-pid="miel-sidr-1000" aria-label="Ajouter Miel de Sidr au panier">+</button>
+    </li>
+  </ul>
+  <p class="stock-chalk">le stock suit la récolte&nbsp;: quand un lot part, le numéro change</p>
+</section>
+
+<!-- ═══ le diagnostic ═══ -->
+<section class="diag" id="diagnostic" aria-labelledby="diag-titre">
+  <div class="diag-inner">
+    <h2 id="diag-titre"><span class="hand">Répondez, la ruche imprime.</span></h2>
+    <p class="diag-sub">Deux questions, un cadre à soulever.</p>
+
+    <div class="diag-panel" id="diag-panel" role="log" aria-live="polite" aria-label="Diagnostic de la ruche">
+      <div class="diag-lines" id="diag-lines"></div>
+      <div class="diag-choices" id="diag-choices">
+        <button class="choice" data-q="besoin" data-v="immunite">L'immunité</button>
+        <button class="choice" data-q="besoin" data-v="respiration">La respiration</button>
+        <button class="choice" data-q="besoin" data-v="digestion">La digestion</button>
+        <button class="choice" data-q="besoin" data-v="energie">L'énergie</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ du cadre au pot ═══ -->
+<section class="process" id="process" aria-labelledby="process-titre">
+  <div class="section-head">
+    <h2 id="process-titre">Du cadre au pot, quarante-cinq jours.</h2>
+    <p>Chaque préparation suit le même chemin, et chaque durée est affichée&nbsp;: parce qu'une infusion ne se précipite pas.</p>
+  </div>
+
+  <ol class="steps">
+    <li class="step">
+      <span class="step-day">J</span>
+      <h3>La récolte</h3>
+      <p>Les cadres sont levés à maturité, opercules fermés. Rien n'est extrait avant l'heure.</p>
+    </li>
+    <li class="step">
+      <span class="step-day">J+2</span>
+      <h3>L'extraction à froid</h3>
+      <p>Désoperculation à la main, extraction douce. Le miel ne dépasse jamais 35&nbsp;°C.</p>
+    </li>
+    <li class="step">
+      <span class="step-day">J+2 → J+42</span>
+      <h3>L'infusion lente</h3>
+      <p>Nigelle, moringa ou gingembre infusent quarante jours, remués chaque semaine.</p>
+    </li>
+    <li class="step">
+      <span class="step-day">J+45</span>
+      <h3>Le lot</h3>
+      <p>Mise en pot à la main. Numéro de lot et date au dos de chaque étiquette.</p>
+    </li>
+  </ol>
+</section>
+
+<!-- ═══ questions ═══ -->
+<section class="faq" id="questions" aria-labelledby="faq-titre">
+  <div class="section-head">
+    <h2 id="faq-titre">Ce qu'on demande à la ruche.</h2>
+  </div>
+
+  <div class="faq-list">
+    <details>
+      <summary>Comment conserver un miel infusé&nbsp;?</summary>
+      <p>À température ambiante, à l'abri de la lumière. La cristallisation est naturelle&nbsp;; c'est la signature d'un miel brut. Pour le rendre liquide, un bain-marie doux sous 35&nbsp;°C, jamais le micro-ondes.</p>
+    </details>
+    <details>
+      <summary>Quelle posologie pour la nigelle&nbsp;?</summary>
+      <p>Dans la tradition, une cuillère à café de miel à la nigelle le matin, ou quelques gouttes d'huile pure. Ces usages ne remplacent ni un avis médical ni un traitement&nbsp;: en cas de doute, demandez à votre médecin.</p>
+    </details>
+    <details>
+      <summary>Enfants et grossesse&nbsp;?</summary>
+      <p>Pas de miel avant douze mois, comme pour tout miel. Pour les femmes enceintes ou allaitantes et les personnes sous traitement, demandez un avis médical avant toute préparation à la nigelle.</p>
+    </details>
+    <details>
+      <summary>Livraison et retours&nbsp;?</summary>
+      <p>Expédition sous 48&nbsp;h, offerte dès 79&nbsp;€. Retour possible sous quatorze jours sur tout pot non ouvert.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ═══ le bulletin ═══ -->
+<section class="bulletin" aria-labelledby="bulletin-titre">
+  <div class="bulletin-inner">
+    <h2 id="bulletin-titre"><span class="hand">Le bulletin de la ruche</span></h2>
+    <p>Récoltes, lots du moment, conseils de conservation. Un envoi par mois, jamais plus.</p>
+    <form class="bulletin-form" id="bulletin-form" novalidate>
+      <label class="visually-hidden" for="bulletin-email">Votre adresse email</label>
+      <input id="bulletin-email" type="email" name="email" placeholder="votre@email.fr" autocomplete="email" required>
+      <button class="btn" type="submit">S'abonner</button>
+    </form>
+    <p class="bulletin-done hand" id="bulletin-done" hidden>noté à la craie&nbsp;: à bientôt&nbsp;!</p>
+  </div>
+</section>
+</main>
+
+<!-- ═══ le socle ═══ -->
+<footer class="socle">
+  <div class="socle-cols">
+    <div class="socle-brand">
+      <p class="wordmark-foot">Miels <i>et</i> Nigelle</p>
+      <p class="socle-line">La boutique-ruche : miels bruts, nigelle d'Éthiopie et préparations infusées, rangées par besoin.</p>
+    </div>
+    <nav aria-label="La ruche">
+      <h3>La ruche</h3>
+      <a href="#cadres">Les cadres</a>
+      <a href="#miels">Miels bruts</a>
+      <a href="#diagnostic">Diagnostic</a>
+      <a href="#process">La fabrique</a>
+    </nav>
+    <nav aria-label="Aide">
+      <h3>Aide</h3>
+      <a href="#questions">Questions fréquentes</a>
+      <a href="#questions">Livraison &amp; retours</a>
+      <a href="#haut">Contact</a>
+    </nav>
+    <div>
+      <h3>Paiement</h3>
+      <p class="pay"><span>CB</span><span>Visa</span><span>Mastercard</span><span>PayPal</span></p>
+    </div>
+  </div>
+  <p class="socle-legal">© 2025 Miels et Nigelle&nbsp;; maquette de démonstration. Prix, lots et contenus fictifs&nbsp;; visuels produits à remplacer par ceux de la boutique.</p>
+</footer>
+
+<!-- ═══ le tiroir panier ═══ -->
+<div class="cart-overlay" id="cart-overlay" hidden></div>
+<aside class="cart" id="cart" role="dialog" aria-modal="true" aria-labelledby="cart-titre" hidden>
+  <header class="cart-head">
+    <h2 id="cart-titre">Votre cadre</h2>
+    <button class="cart-close" id="cart-close" aria-label="Fermer le panier">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 l12 12 M18 6 L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </header>
+
+  <p class="cart-empty hand" id="cart-empty">le cadre est vide<br>soulevez-en un&nbsp;!</p>
+  <ul class="cart-items" id="cart-items"></ul>
+
+  <footer class="cart-foot" id="cart-foot" hidden>
+    <div class="ship" id="ship">
+      <p id="ship-label">Livraison offerte dès 79&nbsp;€</p>
+      <div class="ship-bar"><span id="ship-fill"></span></div>
+    </div>
+    <p class="cart-total"><span>Sous-total</span><b id="cart-total">0,00&nbsp;€</b></p>
+    <button class="btn cart-order" id="cart-order">Passer commande</button>
+  </footer>
+</aside>
+
+<p class="toast hand" id="toast" role="status" aria-live="polite" hidden></p>
+
+<script src="app.js"></script>
+</body>
+</html>
