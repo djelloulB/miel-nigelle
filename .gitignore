@@ -1,6 +1,12 @@
 # Dossier de déploiement généré — voir METTRE-EN-LIGNE.md pour le régénérer
 _en-ligne/
 
+# Secrets — ne jamais versionner
+.env
+.env.*
+!.env.example
+.vercel/
+
 # Fichiers de travail temporaires (planches de contact, sondes, captures)
 _tmp_*/
 _hero/
